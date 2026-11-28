@@ -16,9 +16,9 @@
     {
       id: 'telecom', title: 'Enterprise conversational AI', status: 'TCS · Controlled production WhatsApp rollout',
       client: 'Telecommunications client',
-      description: "Production WhatsApp engineering with durable FastAPI/Cosmos processing, shared MAF workflows, scoped account tools, Azure AI Search RAG and Genesys handover. Application-side Nemotron integration and correlated telemetry support operational diagnosis. Separately owned browser Realtime IVR development; production status does not extend to every channel.",
+      description: "Production WhatsApp engineering with durable FastAPI/Cosmos processing, shared MAF workflows, scoped account tools, Azure AI Search RAG and handover to the existing customer-support platform. Application-side Nemotron integration and correlated telemetry support operational diagnosis. Separately owned browser Realtime IVR development; production status does not extend to every channel.",
       metrics: [['Native WhatsApp', 'controlled production rollout'], ['Browser IVR', 'separate voice development']],
-      stack: ['Python / FastAPI', 'MAF', 'Azure AI Search', 'NVIDIA Nemotron', 'Genesys'],
+      stack: ['Python / FastAPI', 'MAF', 'Azure AI Search', 'NVIDIA Nemotron', 'Existing customer-support platform'],
       capabilities: ['agents', 'retrieval', 'voice', 'approval', 'deployment', 'handover', 'reliability', 'observability'],
       href: 'project-enterprise-ai.html', link: 'Explore the enterprise case study',
     },
