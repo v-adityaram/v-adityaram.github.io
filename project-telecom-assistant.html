@@ -37,22 +37,70 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://vaditya.in/project-telecom-assistant.html#page",
+      "url": "https://vaditya.in/project-telecom-assistant.html",
+      "name": "Telecom AI Assistant Case Study | VSSV Aditya Ram",
+      "description": "A TCS client proof of concept combining chat, real-time voice, approved tools and LangGraph on Azure. Explore the architecture and an illustrative walkthrough.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://vaditya.in/#website"
+      },
+      "author": {
+        "@id": "https://vaditya.in/#aditya"
+      },
+      "breadcrumb": {
+        "@id": "https://vaditya.in/project-telecom-assistant.html#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vaditya.in/project-telecom-assistant.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vaditya.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://vaditya.in/projects.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Telecom assistant",
+          "item": "https://vaditya.in/project-telecom-assistant.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header" data-header>
-    <a class="brand" href="index.html" aria-label="VSSV Aditya Ram home">
+    <a class="brand" href="/" aria-label="VSSV Aditya Ram home">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="22 12 46 40" focusable="false"><polygon points="40,14 50,14 34,50 24,50"/><polygon points="40,14 50,14 66,50 56,50"/><polygon class="signal" points="39.3,38 50.7,38 53.8,45 36.2,45"/></svg>
       </span>
       <span class="brand-name"><b>VSSV</b> Aditya Ram</span>
     </a>
     <nav aria-label="Main navigation" class="site-nav" id="site-nav" data-nav>
-      <a href="index.html#work">Work</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#skills">Skills</a>
-      <a href="index.html#experience">Experience</a>
-      <a href="index.html#contact">Contact</a>
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
       <a class="nav-resume" href="assets/Resume.pdf" download>Resume</a>
     </nav>
     <button class="theme-toggle" type="button" title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="true" data-theme-toggle>
@@ -67,13 +115,14 @@
   <main id="main-content" tabindex="-1">
     <section class="page-hero">
       <div class="wrap reveal">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/projects.html">Projects</a></li><li><span aria-current="page">Telecom assistant</span></li></ol></nav>
         <span class="status client">Client POC &middot; built at Tata Consultancy Services &middot; 2026</span>
         <p class="eyebrow">Case study</p>
         <h1>One assistant.<br>Chat or voice.</h1>
         <p class="lede">A TCS client proof of concept for account questions across chat and four spoken languages. I owned the architecture, implementation and Azure deployment, using AI pair programming throughout.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#walkthrough">Explore the flow</a>
-          <a class="btn btn-secondary" href="index.html#work">&larr; Back to work</a>
+          <a class="btn btn-secondary" href="/#work">&larr; Back to work</a>
         </div>
       </div>
     </section>
@@ -369,7 +418,7 @@
           </div>
           <div class="note mt-md">This was client work. What's shown here is the engineering; the client, its API contracts, hostnames and internal tracking references are intentionally left out. Happy to go deeper in conversation.</div>
           <div class="hero-actions mt-md">
-            <a class="btn btn-primary" href="index.html#contact">Talk about this work</a>
+            <a class="btn btn-primary" href="/#contact">Talk about this work</a>
             <a class="btn btn-secondary" href="projects.html">All work</a>
           </div>
         </div>
@@ -379,7 +428,7 @@
 
   <footer class="site-footer">
     <span>VSSV Aditya Ram &middot; vaditya.in</span>
-    <span><a href="index.html#work">Work</a> &nbsp;&middot;&nbsp; <a href="index.html#contact">Contact</a></span>
+    <span><a href="/#work">Work</a> &nbsp;&middot;&nbsp; <a href="/#contact">Contact</a></span>
   </footer>
 
   <script src="script.js"></script>

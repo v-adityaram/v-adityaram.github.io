@@ -37,22 +37,64 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://vaditya.in/projects.html#page",
+      "url": "https://vaditya.in/projects.html",
+      "name": "AI Projects | VSSV Aditya Ram",
+      "description": "Explore TCS client prototypes and independent AI products: a telecom voice assistant, Budget, and a source-linked portfolio assistant.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://vaditya.in/#website"
+      },
+      "author": {
+        "@id": "https://vaditya.in/#aditya"
+      },
+      "breadcrumb": {
+        "@id": "https://vaditya.in/projects.html#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vaditya.in/projects.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vaditya.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://vaditya.in/projects.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header" data-header>
-    <a class="brand" href="index.html" aria-label="VSSV Aditya Ram home">
+    <a class="brand" href="/" aria-label="VSSV Aditya Ram home">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="22 12 46 40" focusable="false"><polygon points="40,14 50,14 34,50 24,50"/><polygon points="40,14 50,14 66,50 56,50"/><polygon class="signal" points="39.3,38 50.7,38 53.8,45 36.2,45"/></svg>
       </span>
       <span class="brand-name"><b>VSSV</b> Aditya Ram</span>
     </a>
     <nav aria-label="Main navigation" class="site-nav" id="site-nav" data-nav>
-      <a href="index.html#work">Work</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#skills">Skills</a>
-      <a href="index.html#experience">Experience</a>
-      <a href="index.html#contact">Contact</a>
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
       <a class="nav-resume" href="assets/Resume.pdf" download>Resume</a>
     </nav>
     <button class="theme-toggle" type="button" title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="true" data-theme-toggle>
@@ -67,6 +109,7 @@
   <main id="main-content" tabindex="-1">
     <section class="page-hero">
       <div class="wrap reveal">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Projects</span></li></ol></nav>
         <p class="eyebrow">Work</p>
         <h1>Built, tested,<br>and put to work.</h1>
         <p class="lede">Three pieces I'd want read first, then the earlier systems that taught me the parts I now take for granted. No mock-ups &mdash; each entry is something that was built and used.</p>
@@ -103,7 +146,7 @@
               <h3 class="work-title"><a href="live-project-budget.html">Budget, a daily finance app</a></h3>
               <p class="work-summary">A monthly budget becomes a daily allowance. I designed, built and operate the app, including a text-and-voice assistant that asks before changing data.</p>
               <div class="work-tags"><span class="tag">Cloudflare Workers</span><span class="tag">D1 (SQLite)</span><span class="tag">Workers AI</span><span class="tag">Gemini</span></div>
-              <a class="work-preview" href="live-project-budget.html#product-preview" aria-label="Preview Budget with sample data"><img src="assets/budget-preview.jpg" alt="Budget’s daily allowance and expense entry screen, shown with sample data" width="1200" height="820" loading="lazy" decoding="async"></a><div class="work-cta">
+              <a class="work-preview" href="live-project-budget.html#product-preview" aria-label="Preview Budget with sample data"><img src="assets/budget-preview.webp" alt="Budget’s daily allowance and expense entry screen, shown with sample data" width="1200" height="820" loading="lazy" decoding="async"></a><div class="work-cta">
                 <a class="btn btn-primary btn-sm" href="live-project-budget.html#product-preview">Preview Budget</a>
                 <a class="btn btn-secondary btn-sm" href="live-project-budget.html">Project page</a>
                 <a class="btn btn-secondary btn-sm" href="https://budget.vaditya.in/help" target="_blank" rel="noopener noreferrer">User guide</a>
@@ -168,7 +211,7 @@
 
   <footer class="site-footer">
     <span>VSSV Aditya Ram &middot; vaditya.in</span>
-    <span><a href="index.html">Home</a> &nbsp;&middot;&nbsp; <a href="index.html#contact">Contact</a></span>
+    <span><a href="/">Home</a> &nbsp;&middot;&nbsp; <a href="/#contact">Contact</a></span>
   </footer>
 
   <script src="script.js"></script>

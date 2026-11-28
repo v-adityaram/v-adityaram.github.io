@@ -38,22 +38,70 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="work-atlas.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://vaditya.in/work-atlas.html#page",
+      "url": "https://vaditya.in/work-atlas.html",
+      "name": "Interactive Work Atlas | VSSV Aditya Ram",
+      "description": "Explore six AI projects by capability: agents, retrieval, real-time voice and human approval. Share a project or follow the connections.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://vaditya.in/#website"
+      },
+      "author": {
+        "@id": "https://vaditya.in/#aditya"
+      },
+      "breadcrumb": {
+        "@id": "https://vaditya.in/work-atlas.html#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vaditya.in/work-atlas.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vaditya.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://vaditya.in/projects.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Work atlas",
+          "item": "https://vaditya.in/work-atlas.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header" data-header>
-    <a class="brand" href="index.html" aria-label="VSSV Aditya Ram home">
+    <a class="brand" href="/" aria-label="VSSV Aditya Ram home">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="22 12 46 40" focusable="false"><polygon points="40,14 50,14 34,50 24,50"/><polygon points="40,14 50,14 66,50 56,50"/><polygon class="signal" points="39.3,38 50.7,38 53.8,45 36.2,45"/></svg>
       </span>
       <span class="brand-name"><b>VSSV</b> Aditya Ram</span>
     </a>
     <nav aria-label="Main navigation" class="site-nav" id="site-nav" data-nav>
-      <a href="index.html#work">Work</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#skills">Skills</a>
-      <a href="index.html#experience">Experience</a>
-      <a href="index.html#contact">Contact</a>
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
       <a class="nav-resume" href="assets/Resume.pdf" download>Resume</a>
     </nav>
     <button class="theme-toggle" type="button" title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="true" data-theme-toggle>
@@ -68,13 +116,13 @@
   <main id="main-content" tabindex="-1">
     <section class="sec atlas" id="atlas" data-atlas aria-labelledby="atlas-heading">
       <div class="wrap">
-        <a class="atlas-back" href="index.html">&larr; Back to the portfolio</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/projects.html">Projects</a></li><li><span aria-current="page">Work atlas</span></li></ol></nav>
         <div class="atlas-heading">
           <div>
             <p class="eyebrow">Work atlas / an interactive view</p>
             <h1 id="atlas-heading">Different systems.<br><em>Connected thinking.</em></h1>
           </div>
-          <p class="lede">Explore the ideas that connect my work. Pick a project, or follow a capability across client prototypes and products I build for myself.</p>
+          <p class="lede">Explore the ideas that connect my work. Pick a project, or follow a capability across enterprise projects and products I build for myself.</p>
         </div>
 
         <div class="atlas-shell">
@@ -102,7 +150,7 @@
                 <path class="atlas-edge" data-atlas-edge="budget" d="M790 345 H500"/>
                 <path class="atlas-edge" data-atlas-edge="paperbrief" d="M790 520 C605 520 642 345 500 345"/>
               </svg>
-              <div class="atlas-group"><b>At TCS</b><br>Client prototypes</div>
+              <div class="atlas-group"><b>At TCS</b><br>Client projects</div>
               <div class="atlas-group"><b>Independent</b><br>Products &amp; experiments</div>
 
               <button class="atlas-node" data-atlas-node="incident" data-side="left" type="button" style="--x:21%;--y:26%" aria-pressed="false" aria-controls="atlas-detail">
@@ -111,7 +159,7 @@
               </button>
               <button class="atlas-node" data-atlas-node="telecom" data-side="left" type="button" style="--x:21%;--y:53%" aria-pressed="true" aria-controls="atlas-detail">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg>
-                <strong>Telecom voice</strong><small>Talk. Switch. Resolve.</small>
+                <strong>Telecom AI</strong><small>Production &amp; voice engineering</small>
               </button>
               <button class="atlas-node" data-atlas-node="sales" data-side="left" type="button" style="--x:21%;--y:80%" aria-pressed="false" aria-controls="atlas-detail">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M9 21v-7h6v7"/></svg>
@@ -139,14 +187,14 @@
             </div>
 
             <section class="atlas-detail" id="atlas-detail" data-atlas-detail aria-labelledby="atlas-project-title">
-              <div class="atlas-detail-top"><span class="atlas-status" data-atlas-status>TCS &middot; Client proof of concept</span><span class="atlas-step" data-atlas-step>02 / 06</span></div>
-              <h2 id="atlas-project-title" data-atlas-title>A conversation, in four languages.</h2>
-              <p class="atlas-client" data-atlas-client>Africa&rsquo;s largest mobile network operator</p>
-              <p class="atlas-description" data-atlas-description>Account questions by chat or real-time voice. A confidence-gated router handles simple requests; LangGraph coordinates multiple lookups. Only approved tools can reach account data.</p>
-              <dl class="atlas-metrics" data-atlas-metrics><div><dt>4 languages</dt><dd>mid-call switching</dd></div><div><dt>~2.9 s</dt><dd>typical chat latency</dd></div></dl>
-              <div class="atlas-stack" data-atlas-stack><span>Azure OpenAI</span><span>LangGraph</span><span>FastAPI</span><span>WebRTC</span></div>
+              <div class="atlas-detail-top"><span class="atlas-status" data-atlas-status>TCS &middot; Controlled production WhatsApp rollout</span><span class="atlas-step" data-atlas-step>02 / 06</span></div>
+              <h2 id="atlas-project-title" data-atlas-title>Enterprise conversational AI</h2>
+              <p class="atlas-client" data-atlas-client>Telecommunications client</p>
+              <p class="atlas-description" data-atlas-description>Production WhatsApp engineering with durable FastAPI/Cosmos processing, shared MAF workflows, scoped account tools, Azure AI Search RAG and Genesys handover. Application-side Nemotron integration and correlated telemetry support operational diagnosis. Separately owned browser Realtime IVR development; production status does not extend to every channel.</p>
+              <dl class="atlas-metrics" data-atlas-metrics><div><dt>Native WhatsApp</dt><dd>controlled production rollout</dd></div><div><dt>Browser IVR</dt><dd>separate voice development</dd></div></dl>
+              <div class="atlas-stack" data-atlas-stack><span>Python / FastAPI</span><span>MAF</span><span>Azure AI Search</span><span>NVIDIA Nemotron</span><span>Genesys</span></div>
               <div class="atlas-actions">
-                <a class="atlas-detail-link" data-atlas-link href="project-telecom-assistant.html">Explore the case study &nearr;</a>
+                <a class="atlas-detail-link" data-atlas-link href="project-telecom-assistant.html">Explore the earlier chat and voice POC &nearr;</a>
                 <div class="atlas-pager" role="group" aria-label="Browse matching projects"><button type="button" data-atlas-direction="-1" aria-label="Previous project">&larr;</button><button type="button" data-atlas-direction="1" aria-label="Next project">&rarr;</button></div>
               </div>
             </section>
@@ -167,7 +215,7 @@
 
   <footer class="site-footer">
     <span>VSSV Aditya Ram &middot; vaditya.in</span>
-    <span><a href="index.html">Home</a> &nbsp;&middot;&nbsp; <a href="index.html#contact">Contact</a></span>
+    <span><a href="/">Home</a> &nbsp;&middot;&nbsp; <a href="/#contact">Contact</a></span>
   </footer>
   <script src="script.js"></script>
   <script src="work-atlas.js"></script>

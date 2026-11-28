@@ -32,3 +32,36 @@ The header's pause button remembers the visitor's preference across pages. Reduc
 ## Updating the assistant's knowledge
 
 The assistant answers only from a hand-written set of content chunks in the `portfolio-assistant` Worker's `src/content.ts`. When copy on this site changes materially, update those chunks and re-run the ingest endpoint so the embeddings match.
+
+## Search and performance (13 October 2026)
+
+- The public pages are complete static HTML, readable before JavaScript runs. Scroll reveals progressively enhance content below the fold. Keep essential text out of JavaScript-only rendering.
+- `sitemap.xml` lists the five canonical portfolio pages. Add new public pages here and link them from an existing page. Omit query-string atlas states, the 404 page and the old arcade preview; the arcade has its own domain.
+- `robots.txt` allows crawling and advertises the sitemap. The old arcade entry and 404 page intentionally remain `noindex`; do not remove every `noindex` indiscriminately.
+- The homepage includes Person, ProfilePage and WebSite JSON-LD; inner pages include WebPage and BreadcrumbList JSON-LD matching their visible breadcrumbs. Keep biographical claims consistent with visible copy.
+- Titles, descriptions, sharing cards, one H1 per page, image descriptions and reserved dimensions are retained. Internal homepage links use `/` to match the canonical URL.
+- `404.html` provides working home, work and contact links, including when GitHub Pages serves it at a nested missing path. Local Python's default server does not automatically serve this custom error page.
+- Budget and portrait images now use WebP: 75,334 bytes combined, down from 143,471 bytes (47.5% smaller). Original JPEGs remain as source assets. Social cards stay PNG for sharing compatibility.
+- FAQ schema was deliberately omitted: [Google removed FAQ rich results in May 2026](https://developers.google.com/search/updates). Useful, original case studies and accurate markup matter more than adding unrelated schema. Backlinks must be earned; code cannot create a genuine Forbes endorsement.
+
+After publishing, verify `https://vaditya.in/sitemap.xml` returns XML and a missing URL returns HTTP 404. In the verified `vaditya.in` Google Search Console property, submit `sitemap.xml` under Sitemaps, then inspect the homepage and case studies. Ownership verification needs the site's actual Search Console account or its verification token; it cannot be inferred from this repository. Check PageSpeed Insights on the deployed site and Search Console field data before claiming a load-time target. Sitemap submission does not guarantee indexing or rankings. See [Google's sitemap guide](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).
+
+Local validation: all seven HTML files passed local link, fragment, H1, description and image checks; all five sitemap URLs match their canonical tags. Browser checks passed for six pages at 1440, 390 and 320px with no horizontal overflow or uncaught JavaScript errors. JSON-LD parsed on all five indexable pages. The mobile projects page reported zero axe violations, menu Escape dismissal worked, all homepage reveal content remained visible with JavaScript disabled, and the custom 404 retained working assets and navigation at a simulated nested missing URL. These are local checks, not production speed or indexing measurements.
+
+## AI provider decision (13 October 2026)
+
+The current portfolio Worker uses `gemini-3.5-flash-lite` with Cloudflare's `@cf/meta/llama-3.3-70b-instruct-fp8-fast` fallback. Budget uses the same provider pattern plus a response schema, validation and user confirmation before applying actions. Its source records poorer results from smaller fallback models. Keep this tested path for Budget until a candidate passes the same amount/date/action checks; a free-model router can change the model behind a request.
+
+| Service from the screenshots | Free access and setup | Recommendation |
+| --- | --- | --- |
+| [OpenRouter](https://openrouter.ai/pricing/) | Free plan currently lists 50 requests/day. Create a key in [API key settings](https://openrouter.ai/settings/keys) and select a model explicitly labelled free. Provider availability and limits still apply. | Best of these three for a small prototype or comparison. For Budget, evaluate a fixed model with structured output before considering production use. |
+| [Bytez](https://bytez.com/api/pricing) | A $0 tier exists; obtain a key from [API Key](https://bytez.com/api/key). Model size and request limits depend on the plan. A free key does not make every listed commercial model free. The public pricing page does not establish a universal free token allowance. | Useful for model experiments; verify the chosen model's free eligibility, latency and limits in the account. |
+| [NVIDIA NIM](https://docs.api.nvidia.com/nim/docs/product) | Join the developer program via [NVIDIA's API catalog](https://build.nvidia.com/explore/discover) for free prototyping APIs. NVIDIA describes developer access as testing, research and prototyping, with separate production licensing. | A development option, not the default free backend for real Budget users. |
+
+For the existing implementation, [Gemini Flash-Lite](https://ai.google.dev/gemini-api/docs/pricing) already offers a free tier; published standard paid rates are $0.30 per million input tokens and $2.50 per million output tokens. An illustrative 1,000 calls at 2,000 input + 300 output tokens each would cost $1.35 in model tokens on that paid tier, excluding thinking, retries, tools and hosting. Actual prompts and usage vary. Google's pricing table distinguishes free-tier data use from paid-tier data use; assess that before sending personal budget records.
+
+[Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/) includes 10,000 neurons/day, shared across applicable usage; neurons are not tokens. Paid overage and other Cloudflare products are separate. Account plan, quotas and actual bills were not verified in this review.
+
+The two GitHub screenshots show [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) and [OmniRoute](https://github.com/diegosouzapw/OmniRoute). Both aggregate provider access using your credentials; their token headlines are not a new single-provider grant. FreeLLMAPI explicitly describes itself as personal experimentation only. They add hosting and maintenance that these two small Workers do not currently need.
+
+No new AI provider, credentials, paid plan or production configuration was introduced by this SEO update. Keep API keys in Worker secrets, never in the static site or Git history.

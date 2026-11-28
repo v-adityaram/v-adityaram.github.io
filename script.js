@@ -16,7 +16,7 @@ function setTheme(theme) {
   }
 
   if (faviconLink) {
-    faviconLink.href = theme === "light" ? "assets/favicon-light.png" : "assets/favicon-dark.png";
+    faviconLink.href = theme === "light" ? "/assets/favicon-light.png" : "/assets/favicon-dark.png";
   }
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0b1220' : '#f4f2ec');
 }
@@ -138,6 +138,7 @@ if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
+        entry.target.classList.remove("is-pending");
         entry.target.classList.add("is-visible");
         // A diagram can either be the revealed element itself (a standalone
         // figure) or nested inside it (the hero's board card) -- cover both.
@@ -148,7 +149,19 @@ if ("IntersectionObserver" in window) {
     });
   }, { threshold: 0.08 });
 
-  revealItems.forEach((item) => observer.observe(item));
+  revealItems.forEach((item) => {
+    // Content is visible without JavaScript. Only animate sections below the fold;
+    // the headline should never wait for an observer before it can be read.
+    if (!reducedMotion.matches && item.getBoundingClientRect().top >= window.innerHeight) {
+      item.classList.add("is-pending");
+    }
+    observer.observe(item);
+  });
+  document.addEventListener("focusin", (event) => {
+    if (event.target instanceof Element) {
+      event.target.closest(".reveal")?.classList.remove("is-pending");
+    }
+  });
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
   document.querySelectorAll(".diagram").forEach((item) => item.classList.add("is-drawn"));

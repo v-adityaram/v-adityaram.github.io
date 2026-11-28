@@ -602,8 +602,24 @@ button { font: inherit; color: inherit; }
 
 /* ---------- reveal ---------- */
 
-.reveal { opacity: 0; transform: translateY(10px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.reveal { opacity: 1; transform: none; transition: opacity 0.5s ease, transform 0.5s ease; }
+.reveal.is-pending { opacity: 0; transform: translateY(10px); }
 .reveal.is-visible { opacity: 1; transform: none; }
+
+/* Real navigation on case studies; the same hierarchy appears in structured data. */
+.breadcrumbs { margin-bottom: 24px; color: var(--ink-2); font-size: .85rem; }
+.breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.breadcrumbs li { display: flex; align-items: baseline; gap: 8px; }
+.breadcrumbs li + li::before { content: "/"; color: var(--ink-3); }
+.breadcrumbs a { text-underline-offset: 4px; }
+.breadcrumbs a:hover { color: var(--signal); }
+.breadcrumbs [aria-current] { color: var(--ink); }
+.not-found { min-height: 70vh; }
+.not-found .lede { max-width: 50ch; }
+
+@media print {
+  .reveal.is-pending { opacity: 1; transform: none; }
+}
 
 /* ---------- Ask-about-Aditya widget ---------- */
 
@@ -803,7 +819,7 @@ button, a, summary { touch-action: manipulation; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal, .reveal.is-pending { opacity: 1; transform: none; transition: none; }
   .btn, .theme-toggle, .work-row, .work-title, .btn .arrow { transition: none; }
   .fd-pulse { display: none; }
   .fd-ln { stroke-dashoffset: 0 !important; transition: none; }
