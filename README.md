@@ -1,8 +1,18 @@
 # vaditya.in
 
-Personal site of VSSV Aditya Ram: AI engineer building enterprise prototypes at TCS and independent live products with Azure and Cloudflare.
+Personal site of VSSV Aditya Ram: Applied AI engineer delivering enterprise conversational AI at TCS and operating independent products.
 
 Live at https://vaditya.in (GitHub Pages, `CNAME` in this repo).
+
+## Local repositioning draft ? 28 November 2026
+
+This draft is local only. Do not push, deploy, modify live databases or run live assistant ingestion without the user's approval.
+
+- `project-enterprise-ai.html` is the current enterprise flagship, including voice development, conceptual architecture, contribution boundaries and controlled WhatsApp rollout.
+- `project-enterprise-work.html` covers incident-response and sales/service POCs and airport architecture.
+- `project-telecom-assistant.html` retains the historical POC walkthrough and original diagram, with the subsequent MAF migration documented separately.
+- `assets/VSSV_Aditya_Ram_Resume.pdf` and `.docx` are public-safe copies of the selected current resume. The legacy Resume filenames remain matching aliases for old links.
+- Review evidence and the before/after comparison are outside the deployable repository in `.review/reposition-20261128/`.
 
 ## What's here
 
@@ -31,12 +41,12 @@ The header's pause button remembers the visitor's preference across pages. Reduc
 
 ## Updating the assistant's knowledge
 
-The assistant answers only from a hand-written set of content chunks in the `portfolio-assistant` Worker's `src/content.ts`. When copy on this site changes materially, update those chunks and re-run the ingest endpoint so the embeddings match.
+The assistant uses the hand-written public corpus in `portfolio-assistant/src/content.ts` directly. The model selects supporting source IDs; the server accepts only known sources. Corpus and prompt changes require a separately approved Worker deployment and invalidate answer caches. Vector ingestion is optional and is not required for the current full-corpus answering path. Never ingest private resume-context or telemetry attachments.
 
 ## Search and performance (13 October 2026)
 
 - The public pages are complete static HTML, readable before JavaScript runs. Scroll reveals progressively enhance content below the fold. Keep essential text out of JavaScript-only rendering.
-- `sitemap.xml` lists the five canonical portfolio pages. Add new public pages here and link them from an existing page. Omit query-string atlas states, the 404 page and the old arcade preview; the arcade has its own domain.
+- `sitemap.xml` lists the canonical portfolio pages. Add new public pages here and link them from an existing page. Omit query-string atlas states, the 404 page and the old arcade preview; the arcade has its own domain.
 - `robots.txt` allows crawling and advertises the sitemap. The old arcade entry and 404 page intentionally remain `noindex`; do not remove every `noindex` indiscriminately.
 - The homepage includes Person, ProfilePage and WebSite JSON-LD; inner pages include WebPage and BreadcrumbList JSON-LD matching their visible breadcrumbs. Keep biographical claims consistent with visible copy.
 - Titles, descriptions, sharing cards, one H1 per page, image descriptions and reserved dimensions are retained. Internal homepage links use `/` to match the canonical URL.

@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A TCS client proof of concept combining chat, real-time voice, approved tools and LangGraph on Azure. Explore the architecture and an illustrative walkthrough.">
+  <meta name="description" content="Historical TCS telecom POC: LangGraph to Microsoft Agent Framework migration, approved tools, chat and WebRTC voice, Cosmos DB and Azure VM deployment.">
   <title>Telecom AI Assistant Case Study | VSSV Aditya Ram</title>
   <link rel="canonical" href="https://vaditya.in/project-telecom-assistant.html">
   <meta name="theme-color" content="#f4f2ec">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="VSSV Aditya Ram">
   <meta property="og:title" content="Telecom AI Assistant Case Study | VSSV Aditya Ram">
-  <meta property="og:description" content="A TCS client proof of concept combining chat, real-time voice, approved tools and LangGraph on Azure. Explore the architecture and an illustrative walkthrough.">
+  <meta property="og:description" content="Historical TCS telecom POC: LangGraph to Microsoft Agent Framework migration, approved tools, chat and WebRTC voice, Cosmos DB and Azure VM deployment.">
   <meta property="og:url" content="https://vaditya.in/project-telecom-assistant.html">
   <meta property="og:image" content="https://vaditya.in/assets/social-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="VSSV Aditya Ram. AI engineer building agents, voice assistants and useful products.">
+  <meta property="og:image:alt" content="VSSV Aditya Ram. Applied AI engineer delivering enterprise AI systems.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Telecom AI Assistant Case Study | VSSV Aditya Ram">
-  <meta name="twitter:description" content="A TCS client proof of concept combining chat, real-time voice, approved tools and LangGraph on Azure. Explore the architecture and an illustrative walkthrough.">
+  <meta name="twitter:description" content="Historical TCS telecom POC: LangGraph to Microsoft Agent Framework migration, approved tools, chat and WebRTC voice, Cosmos DB and Azure VM deployment.">
   <meta name="twitter:image" content="https://vaditya.in/assets/social-preview.png">
   <link rel="icon" type="image/png" href="assets/favicon-light.png" data-favicon-link>
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -46,7 +46,7 @@
       "@id": "https://vaditya.in/project-telecom-assistant.html#page",
       "url": "https://vaditya.in/project-telecom-assistant.html",
       "name": "Telecom AI Assistant Case Study | VSSV Aditya Ram",
-      "description": "A TCS client proof of concept combining chat, real-time voice, approved tools and LangGraph on Azure. Explore the architecture and an illustrative walkthrough.",
+      "description": "Historical TCS telecom POC: LangGraph to Microsoft Agent Framework migration, approved tools, chat and WebRTC voice, Cosmos DB and Azure VM deployment.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://vaditya.in/#website"
@@ -101,7 +101,7 @@
       <a href="/#skills">Skills</a>
       <a href="/#experience">Experience</a>
       <a href="/#contact">Contact</a>
-      <a class="nav-resume" href="assets/Resume.pdf" download>Resume</a>
+      <a class="nav-resume" href="assets/VSSV_Aditya_Ram_Resume.pdf" download>Resume</a>
     </nav>
     <button class="theme-toggle" type="button" title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="true" data-theme-toggle>
       <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -116,11 +116,11 @@
     <section class="page-hero">
       <div class="wrap reveal">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/projects.html">Projects</a></li><li><span aria-current="page">Telecom assistant</span></li></ol></nav>
-        <span class="status client">Client POC &middot; built at Tata Consultancy Services &middot; 2026</span>
+        <span class="status client">Historical deployed POC &middot; Tata Consultancy Services &middot; 2026</span>
         <p class="eyebrow">Case study</p>
-        <h1>One assistant.<br>Chat or voice.</h1>
+        <h1>Earlier telecom POC.<br>From LangGraph to MAF.</h1>
         <p class="lede">A TCS client proof of concept for account questions across chat and four spoken languages. I owned the architecture, implementation and Azure deployment, using AI pair programming throughout.</p>
-        <div class="hero-actions">
+        <p class="scope-note">This earlier independently built POC is separate from the current enterprise platform and its controlled WhatsApp rollout. <a href="project-enterprise-ai.html">See the enterprise case study &rarr;</a></p><div class="hero-actions">
           <a class="btn btn-primary" href="#walkthrough">Explore the flow</a>
           <a class="btn btn-secondary" href="/#work">&larr; Back to work</a>
         </div>
@@ -132,7 +132,7 @@
       <div class="wrap">
         <div class="sec-head">
           <h2 id="walkthrough-title">Follow a question through the system.</h2>
-          <p class="lede">An illustrative walkthrough with synthetic examples. Choose a question to see why the route changes.</p>
+          <p class="lede">A synthetic walkthrough of the earlier routing design. It explains tool boundaries, not the current enterprise production architecture. Choose a question to see why the route changes.</p>
         </div>
         <div class="walkthrough" data-telecom-preview>
           <div class="walkthrough-controls" role="group" aria-label="Choose an illustrative scenario">
@@ -167,12 +167,12 @@
     <section class="sec">
       <div class="wrap two-col">
         <div class="reveal">
-          <p class="eyebrow">The shape of it</p>
+          <p class="eyebrow">Original implementation</p>
           <h2 class="h2-sm">Deterministic first, a model only where it earns its place.</h2>
           <div class="prose mt-sm">
-            <p>One FastAPI backend serves both chat and voice, and every real account lookup in either path goes through the same allow-listed tool layer. Five distinct LLM call sites exist in the whole system; everything else &mdash; routing thresholds, the tool allow-list, the answer templates &mdash; is plain Python with no model involved.</p>
-            <p>A broad question ("what's my balance") costs one model call and a template. A narrow one ("is my phone 5G?") costs two. Only a question that genuinely needs several lookups at once ("am I eligible for 5G?" depends on both the plan and the device) enters the LangGraph graph: a plan node picks the tools, a deterministic fetch node calls them concurrently, an answer node writes the reply grounded in what came back.</p>
-            <p>When the router isn't confident, the assistant asks one clarifying question and calls nothing. No telecom API is ever hit on a guess.</p>
+            <p>In the original design, one FastAPI backend served chat and voice, with account lookups routed through the same allow-listed tool layer. The initial LangGraph build had five distinct LLM call sites; everything else &mdash; routing thresholds, the tool allow-list, the answer templates &mdash; is plain Python with no model involved.</p>
+            <p>In that original routing design, a broad question ("what's my balance") costs one model call and a template. A narrow one ("is my phone 5G?") costs two. Only a question that genuinely needs several lookups at once ("am I eligible for 5G?" depends on both the plan and the device) enters the LangGraph graph: a plan node picks the tools, a deterministic fetch node calls them concurrently, an answer node writes the reply grounded in what came back.</p>
+            <p>When the router isn't confident, the assistant asks one clarifying question and calls nothing. The routing design avoids calling account tools when intent is unresolved.</p>
           </div>
         </div>
         <div class="reveal">
@@ -181,10 +181,10 @@
               <tr><th scope="row">Role</th><td>Solo &mdash; architecture, backend, frontend, Azure deployment, testing; AI pair-programmed throughout</td></tr>
               <tr><th scope="row">Runs on</th><td>A 1&nbsp;GB Ubuntu Azure VM behind nginx; no local models by design</td></tr>
               <tr><th scope="row">Models</th><td>Azure OpenAI GPT-5-series for routing, planning and answers; a Realtime voice model; a live-transcription model; a TTS model for read-aloud</td></tr>
-              <tr><th scope="row">Orchestration</th><td>LangGraph (plan &rarr; fetch &rarr; answer) in the current build; a self-hosted Microsoft Agent Framework version is still under evaluation</td></tr>
+              <tr><th scope="row">Orchestration</th><td>Initially LangGraph plan / fetch / answer; subsequently migrated to a Microsoft Agent Framework supervisor-specialist workflow shared by chat and voice relays</td></tr>
               <tr><th scope="row">State &amp; search</th><td>Azure Cosmos DB for NoSQL (one document per conversation); Azure AI Search over history</td></tr>
               <tr><th scope="row">Voice transport</th><td>WebRTC from the browser straight to Azure; a self-hosted TURN relay for networks that block UDP</td></tr>
-              <tr><th scope="row">Verification</th><td>149 fully-mocked unit tests; a 47-check live smoke suite run against the deployed VM</td></tr>
+              <tr><th scope="row">Verification</th><td>184 tests locally/on the VM and seven live functional cases, as recorded in the latest resume. POC validation, not production traffic evidence.</td></tr>
               <tr><th scope="row">Languages (voice)</th><td>English, Hindi, Telugu, Tamil &mdash; detected and switched mid-call</td></tr>
             </tbody>
           </table>
@@ -196,10 +196,10 @@
       <div class="wrap">
         <div class="sec-head reveal">
           <p class="eyebrow">Architecture</p>
-          <h2>Two front ends, one gate, five tools.</h2>
+          <h2>Original architecture: two front ends, one gate, five tools.</h2>
         </div>
         <figure class="figure diagram reveal">
-          <div class="figure-scroll">
+          <div class="figure-scroll" tabindex="0" role="region" aria-label="Historical architecture diagram; scroll horizontally for the full diagram">
           <svg viewBox="0 0 1000 500" role="img" aria-labelledby="arch-title arch-desc" xmlns="http://www.w3.org/2000/svg">
             <title id="arch-title">System architecture</title>
             <desc id="arch-desc">Browser chat and voice both reach a FastAPI gateway. Chat goes through an intent router that either calls a tool directly, asks a clarifying question, or runs a LangGraph plan, fetch, answer graph. Voice connects the browser directly to Azure's Realtime API over WebRTC and calls back to the gateway for tools. All tool calls pass through one allow-listed tool layer to the telecom APIs. Cosmos DB stores conversations and Azure AI Search indexes them.</desc>
@@ -299,7 +299,7 @@
             <text class="sub" x="480" y="442">search over history</text>
           </svg>
           </div>
-          <figcaption>Redrawn for this page from the project's own architecture document; names of the client, endpoints and hosts omitted.</figcaption>
+          <figcaption>Historical LangGraph architecture, preceding the MAF migration. Redrawn without client names, endpoints or host identifiers.</figcaption>
         </figure>
       </div>
     </section>
@@ -333,8 +333,8 @@
       <div class="wrap">
         <div class="sec-head reveal">
           <p class="eyebrow">Approaches explored</p>
-          <h2>Four ways to build the same assistant.</h2>
-          <p class="lede">The requirement was fixed; the agent stack wasn't. Each was built far enough to see how it behaved against the constraints that mattered here: latency per turn, control over what the model can call, and running on a very small VM. The last two are still being weighed against each other.</p>
+          <h2>Implementation history and migration.</h2>
+          <p class="lede">Early experiments compared hosted agents and explicit routing. The independently deployed POC first used LangGraph, then migrated to a self-hosted MAF supervisor-specialist workflow. The diagram and walkthrough above document the original design.</p>
         </div>
         <div class="steps reveal">
           <div class="step">
@@ -355,14 +355,14 @@
             <div class="step-n">03</div>
             <div>
               <h3>Microsoft Agent Framework, self-hosted</h3>
-              <p>MAF without the hosted runtime, on our own gateway. Recovers the control the hosted version gave up, and it's still on the table &mdash; explored alongside the LangGraph build rather than ruled out. The call between the two hasn't been made yet.</p>
+              <p>The later implementation migrated to a Microsoft Agent Framework supervisor-specialist workflow shared by chat and voice relays. Approved account tools, bounded execution, Cosmos DB context and timing traces remained explicit application responsibilities.</p>
             </div>
           </div>
-          <div class="step chosen">
+          <div class="step">
             <div class="step-n">04</div>
             <div>
               <h3>FastAPI + a confidence-gated router, LangGraph only for the hard cases</h3>
-              <p>Plain Python owns routing, clarification and the allow-list; LangGraph runs only the plan&rarr;fetch&rarr;answer graph for multi-lookup questions; voice goes to Azure's Realtime API directly. Lowest latency, tightest control, and light enough for a 1&nbsp;GB VM. This is what the current build runs on.</p>
+              <p>The original implementation used Python routing and a LangGraph plan / fetch / answer graph for multi-lookup questions, alongside WebRTC voice. This is preserved as historical architecture rather than presented as the current enterprise platform.</p>
             </div>
           </div>
         </div>
@@ -378,7 +378,7 @@
         <div class="panel-grid">
           <article class="card reveal">
             <h3>Language switching mid-call</h3>
-            <p>Left to itself, the voice model kept whatever language the previous turn was in &mdash; a caller who switched from Hindi to Telugu got Hindi back, once with an explanation of why. Telling it the language after the fact was worse, because the transcript arrives after it has often already started answering. The fix changed who controls turn-taking: server-side voice detection still commits the utterance but no longer auto-replies; the browser waits for the transcript, detects the script by Unicode block (filler words deliberately below the threshold so "haan" can't flip the session), sends the model an explicit current-language instruction, and only then asks for a response. About a second per turn, in exchange for the language being a stated fact instead of a guess.</p>
+            <p>Left to itself, the voice model kept whatever language the previous turn was in &mdash; a caller who switched from Hindi to Telugu got Hindi back, once with an explanation of why. Telling it the language after the fact was worse, because the transcript arrives after it has often already started answering. The fix changed who controls turn-taking: server-side voice detection still commits the utterance but no longer auto-replies; the browser waits for the transcript, detects the script by Unicode block (filler words deliberately below the threshold so "haan" can't flip the session), sends the model an explicit current-language instruction, and only then asks for a response. This trades additional turn coordination for explicit language control.</p>
           </article>
           <article class="card reveal">
             <h3>An Azure API that replaces instead of merges</h3>
@@ -386,11 +386,11 @@
           </article>
           <article class="card reveal">
             <h3>Voice through a corporate network</h3>
-            <p>Calls worked on phones and personal laptops and failed on managed corporate ones &mdash; twenty seconds stuck connecting, then dropped. A network capture pinned it on outbound UDP being blocked, which STUN can't route around. The fix is a self-hosted TURN relay on the same VM: the browser opens one outbound TLS connection to it that looks like ordinary HTTPS, and the VM relays to Azure over UDP itself. Credentials are short-lived HMAC tokens minted per call, mirroring how the Azure key never reaches the browser either.</p>
+            <p>WebRTC connectivity differed across personal and managed devices. A TURN relay with short-lived credentials was implemented, but the evidence does not establish that voice worked on every corporate network. Deployment and universal network compatibility are different claims.</p>
           </article>
           <article class="card reveal">
             <h3>Small box, honest failure modes</h3>
-            <p>Everything runs on a 1&nbsp;GB VM, so there is no local model and no room for a heavy agent runtime &mdash; a real input to the current build running on approach four above. Any model failure (timeout, malformed JSON, API error) degrades to a defined fallback &mdash; low confidence, an empty plan, a polite "couldn't fetch that" &mdash; never a guess and never a crash. The customer's identity is a field the browser sends and the backend owns; neither model can supply or override it.</p>
+            <p>The POC ran on an Azure Ubuntu VM with remote models. Bounded execution and defined responses handle model timeouts, malformed output and tool failures. Account identity stays in application-controlled context rather than being chosen by a model.</p>
           </article>
         </div>
       </div>
@@ -414,7 +414,7 @@
         <div class="reveal">
           <p class="eyebrow">Stack</p>
           <div class="tag-row mt-xs">
-            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Azure OpenAI</span><span class="tag">Realtime API</span><span class="tag">LangGraph</span><span class="tag">Azure AI Foundry (explored)</span><span class="tag">Microsoft Agent Framework (explored)</span><span class="tag">Azure Cosmos DB</span><span class="tag">Azure AI Search</span><span class="tag">Azure VM</span><span class="tag">WebRTC</span><span class="tag">coturn (TURN)</span><span class="tag">nginx</span><span class="tag">systemd</span><span class="tag">Let's Encrypt</span><span class="tag">pytest</span><span class="tag">Vanilla JS</span>
+            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Azure OpenAI</span><span class="tag">Realtime API</span><span class="tag">LangGraph</span><span class="tag">Azure AI Foundry (explored)</span><span class="tag">Microsoft Agent Framework (implemented migration)</span><span class="tag">Azure Cosmos DB</span><span class="tag">Azure AI Search</span><span class="tag">Azure VM</span><span class="tag">WebRTC</span><span class="tag">coturn (TURN)</span><span class="tag">nginx</span><span class="tag">systemd</span><span class="tag">Let's Encrypt</span><span class="tag">pytest</span><span class="tag">Vanilla JS</span>
           </div>
           <div class="note mt-md">This was client work. What's shown here is the engineering; the client, its API contracts, hostnames and internal tracking references are intentionally left out. Happy to go deeper in conversation.</div>
           <div class="hero-actions mt-md">

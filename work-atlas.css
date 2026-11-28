@@ -29,7 +29,7 @@
 .atlas-edge.is-selected { stroke: var(--signal); stroke-width: 2; }
 .atlas-edge.is-muted { opacity: .15; }
 .atlas-orbit { fill: none; stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-dasharray: 3 7; }
-.atlas-group { position: absolute; top: 28px; width: 40%; text-align: center; color: var(--ink-3); text-transform: uppercase; line-height: 1.7; }
+.atlas-group { position: absolute; top: 28px; width: 40%; text-align: center; color: var(--ink-2); text-transform: uppercase; line-height: 1.7; }
 .atlas-group b { color: var(--ink-2); font-weight: 500; }
 .atlas-group:first-of-type { left: 1%; }
 .atlas-group:nth-of-type(2) { right: 1%; }

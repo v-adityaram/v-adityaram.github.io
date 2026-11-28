@@ -6,12 +6,12 @@
   const projects = [
     {
       id: 'incident', title: 'Incident response AI', status: 'TCS · Client proof of concept',
-      client: 'A global beauty leader',
+      client: 'Beauty industry client',
       description: 'Turns monitoring evidence into a timeline, ranked root-cause hypotheses and a recovery plan. Citations are checked in code; recovery stays behind human approval.',
-      metrics: [['124 → ~70 s', 'diagnosis latency'], ['400+', 'existing monitoring rules']],
+      metrics: [['Evidence-grounded', 'diagnosis hypotheses'], ['Human approval', 'before recovery actions']],
       stack: ['Azure AI Foundry', 'Python', 'GPT-5', 'Azure VM'],
       capabilities: ['agents', 'retrieval', 'approval', 'deployment'],
-      href: 'assets/Resume.pdf', link: 'Read in my resume',
+      href: 'project-enterprise-work.html#incident', link: 'Explore the engineering',
     },
     {
       id: 'telecom', title: 'Enterprise conversational AI', status: 'TCS · Controlled production WhatsApp rollout',
@@ -19,17 +19,17 @@
       description: "Production WhatsApp engineering with durable FastAPI/Cosmos processing, shared MAF workflows, scoped account tools, Azure AI Search RAG and Genesys handover. Application-side Nemotron integration and correlated telemetry support operational diagnosis. Separately owned browser Realtime IVR development; production status does not extend to every channel.",
       metrics: [['Native WhatsApp', 'controlled production rollout'], ['Browser IVR', 'separate voice development']],
       stack: ['Python / FastAPI', 'MAF', 'Azure AI Search', 'NVIDIA Nemotron', 'Genesys'],
-      capabilities: ['agents', 'retrieval', 'voice', 'approval', 'deployment'],
-      href: 'project-telecom-assistant.html', link: 'Explore the earlier chat and voice POC',
+      capabilities: ['agents', 'retrieval', 'voice', 'approval', 'deployment', 'handover', 'reliability', 'observability'],
+      href: 'project-enterprise-ai.html', link: 'Explore the enterprise case study',
     },
     {
       id: 'sales', title: 'Sales & service assistants', status: 'TCS · Client prototypes',
-      client: 'North America’s largest roofing manufacturer',
+      client: 'Roofing manufacturer client',
       description: 'Two assistants for orders, products and warranties. Python owns pricing, stock and credit checks. People confirm orders, and uncertain warranty answers go to a review queue.',
-      metrics: [['~1.7 s', 'tuned model latency'], ['160 tests', 'offline, mocked suite']],
+      metrics: [['Deterministic checks', 'pricing, stock and credit'], ['Client demo', 'prototype delivery']],
       stack: ['Azure AI Foundry', 'FastAPI', 'Python', 'WebRTC'],
       capabilities: ['agents', 'voice', 'approval', 'deployment'],
-      href: 'assets/Resume.pdf', link: 'Read in my resume',
+      href: 'project-enterprise-work.html#sales', link: 'Explore the engineering',
     },
     {
       id: 'portfolio', title: 'Ask about Aditya', status: 'Independent · Live product',
@@ -37,7 +37,7 @@
       description: 'Answers questions from my published work, with source links and a model fallback. A small corpus taught a useful lesson: retrieve less aggressively when dropping context costs more than including it.',
       metrics: [['Source-linked', 'answers about my work'], ['2 providers', 'generation + fallback']],
       stack: ['Cloudflare Workers', 'Vectorize', 'Gemini', 'Workers AI'],
-      capabilities: ['retrieval', 'deployment'],
+      capabilities: ['retrieval', 'deployment', 'reliability'],
       href: 'projects.html#ask-aditya', link: 'See how it works',
     },
     {
