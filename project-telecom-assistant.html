@@ -1,28 +1,29 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Historical TCS telecom POC: LangGraph to Microsoft Agent Framework migration, approved tools, chat and WebRTC voice, Cosmos DB and Azure VM deployment.">
-  <title>Telecom AI Assistant Case Study | VSSV Aditya Ram</title>
-  <link rel="canonical" href="https://vaditya.in/project-telecom-assistant.html">
-  <meta name="theme-color" content="#f4f2ec">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="VSSV Aditya Ram">
-  <meta property="og:title" content="Telecom AI Assistant Case Study | VSSV Aditya Ram">
-  <meta property="og:description" content="Historical TCS telecom POC: LangGraph to Microsoft Agent Framework migration, approved tools, chat and WebRTC voice, Cosmos DB and Azure VM deployment.">
-  <meta property="og:url" content="https://vaditya.in/project-telecom-assistant.html">
-  <meta property="og:image" content="https://vaditya.in/assets/social-preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="VSSV Aditya Ram. Applied AI engineer delivering enterprise AI systems.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Telecom AI Assistant Case Study | VSSV Aditya Ram">
-  <meta name="twitter:description" content="Historical TCS telecom POC: LangGraph to Microsoft Agent Framework migration, approved tools, chat and WebRTC voice, Cosmos DB and Azure VM deployment.">
-  <meta name="twitter:image" content="https://vaditya.in/assets/social-preview.png">
-  <link rel="icon" type="image/png" href="assets/favicon-light.png" data-favicon-link>
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Applied AI engineering experience: application development, collaboration and reliable software delivery." name="description"/>
+<title>Earlier conversational AI POC | VSSV Aditya Ram</title>
+<link href="https://vaditya.in/project-telecom-assistant.html" rel="canonical"/>
+<meta content="#f4f2ec" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="VSSV Aditya Ram" property="og:site_name"/>
+<meta content="Earlier conversational AI POC" property="og:title"/>
+<meta content="Applied AI engineering experience: application development, collaboration and reliable software delivery." property="og:description"/>
+<meta content="https://vaditya.in/project-telecom-assistant.html" property="og:url"/>
+<meta content="https://vaditya.in/assets/social-preview.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="VSSV Aditya Ram. Applied AI engineer delivering enterprise AI systems." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Earlier conversational AI POC" name="twitter:title"/>
+<meta content="Applied AI engineering experience: application development, collaboration and reliable software delivery." name="twitter:description"/>
+<meta content="https://vaditya.in/assets/social-preview.png" name="twitter:image"/>
+<link data-favicon-link="" href="assets/favicon-light.png" rel="icon" type="image/png"/>
+<link href="assets/apple-touch-icon.png" rel="apple-touch-icon"/>
+<script>
     // Runs before first paint so there's no flash of the wrong theme.
     // No stored choice follows the OS/browser preference.
     (function () {
@@ -33,20 +34,19 @@
       document.querySelector('meta[name="theme-color"]').content = dark ? "#0b1220" : "#f4f2ec";
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">
-{
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
       "@id": "https://vaditya.in/project-telecom-assistant.html#page",
       "url": "https://vaditya.in/project-telecom-assistant.html",
-      "name": "Telecom AI Assistant Case Study | VSSV Aditya Ram",
-      "description": "Historical TCS telecom POC: LangGraph to Microsoft Agent Framework migration, approved tools, chat and WebRTC voice, Cosmos DB and Azure VM deployment.",
+      "name": "Earlier conversational AI POC",
+      "description": "Applied AI engineering experience: application development, collaboration and reliable software delivery.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://vaditya.in/#website"
@@ -77,362 +77,44 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Telecom assistant",
+          "name": "Earlier conversational AI POC",
           "item": "https://vaditya.in/project-telecom-assistant.html"
         }
       ]
     }
   ]
-}
-  </script>
+}</script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header" data-header>
-    <a class="brand" href="/" aria-label="VSSV Aditya Ram home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="22 12 46 40" focusable="false"><polygon points="40,14 50,14 34,50 24,50"/><polygon points="40,14 50,14 66,50 56,50"/><polygon class="signal" points="39.3,38 50.7,38 53.8,45 36.2,45"/></svg>
-      </span>
-      <span class="brand-name"><b>VSSV</b> Aditya Ram</span>
-    </a>
-    <nav aria-label="Main navigation" class="site-nav" id="site-nav" data-nav>
-      <a href="/#work">Work</a>
-      <a href="/#about">About</a>
-      <a href="/#skills">Skills</a>
-      <a href="/#experience">Experience</a>
-      <a href="/#contact">Contact</a>
-      <a class="nav-resume" href="assets/VSSV_Aditya_Ram_Resume.pdf" download>Resume</a>
-    </nav>
-    <button class="theme-toggle" type="button" title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="true" data-theme-toggle>
-      <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-      <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-    </button>
-    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
-      <span></span><span></span><span></span>
-    </button>
-  </header>
-
-  <main id="main-content" tabindex="-1">
-    <section class="page-hero">
-      <div class="wrap reveal">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/projects.html">Projects</a></li><li><span aria-current="page">Telecom assistant</span></li></ol></nav>
-        <span class="status client">Historical deployed POC &middot; Tata Consultancy Services &middot; 2026</span>
-        <p class="eyebrow">Case study</p>
-        <h1>Earlier telecom POC.<br>From LangGraph to MAF.</h1>
-        <p class="lede">A TCS client proof of concept for account questions across chat and four spoken languages. I owned the architecture, implementation and Azure deployment, using AI pair programming throughout.</p>
-        <p class="scope-note">This earlier independently built POC is separate from the current enterprise platform and its controlled WhatsApp rollout. <a href="project-enterprise-ai.html">See the enterprise case study &rarr;</a></p><div class="hero-actions">
-          <a class="btn btn-primary" href="#walkthrough">Explore the flow</a>
-          <a class="btn btn-secondary" href="/#work">&larr; Back to work</a>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="sec" id="walkthrough" aria-labelledby="walkthrough-title">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2 id="walkthrough-title">Follow a question through the system.</h2>
-          <p class="lede">A synthetic walkthrough of the earlier routing design. It explains tool boundaries, not the current enterprise production architecture. Choose a question to see why the route changes.</p>
-        </div>
-        <div class="walkthrough" data-telecom-preview>
-          <div class="walkthrough-controls" role="group" aria-label="Choose an illustrative scenario">
-            <button class="walkthrough-choice" type="button" data-preview-example="balance" aria-pressed="true" aria-controls="preview-result">Balance</button>
-            <button class="walkthrough-choice" type="button" data-preview-example="eligibility" aria-pressed="false" aria-controls="preview-result">5G eligibility</button>
-            <button class="walkthrough-choice" type="button" data-preview-example="clarify" aria-pressed="false" aria-controls="preview-result">Clarification</button>
-            <button class="walkthrough-choice" type="button" data-preview-example="voice" aria-pressed="false" aria-controls="preview-result">Voice language switch</button>
-          </div>
-          <div class="walkthrough-body" id="preview-result">
-            <div class="walkthrough-conversation">
-              <h3>Example conversation</h3>
-              <p class="demo-question" data-preview-question>What is my balance?</p>
-              <p class="demo-answer" data-preview-answer>Your available balance is R184.50.</p>
-              <p class="demo-source" data-preview-source>Sample source: account balance. One lookup; no multi-step graph.</p>
-            </div>
-            <div class="walkthrough-trace">
-              <h3>What happens behind the answer</h3>
-              <ol data-preview-steps>
-                <li>Route a clear balance question to the approved balance tool.</li>
-                <li>Fetch account data through the backend-owned customer identity.</li>
-                <li>Format the returned amount into a deterministic answer.</li>
-              </ol>
-            </div>
-          </div>
-          <p class="walkthrough-caption">Illustrative interface, based on the documented POC. The examples are synthetic; this preview does not connect to client systems or record audio.</p>
-          <noscript><p class="walkthrough-foot">JavaScript enables scenario switching. The balance example is shown above.</p></noscript>
-          <p class="sr-only" role="status" aria-live="polite" data-preview-announcement></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap two-col">
-        <div class="reveal">
-          <p class="eyebrow">Original implementation</p>
-          <h2 class="h2-sm">Deterministic first, a model only where it earns its place.</h2>
-          <div class="prose mt-sm">
-            <p>In the original design, one FastAPI backend served chat and voice, with account lookups routed through the same allow-listed tool layer. The initial LangGraph build had five distinct LLM call sites; everything else &mdash; routing thresholds, the tool allow-list, the answer templates &mdash; is plain Python with no model involved.</p>
-            <p>In that original routing design, a broad question ("what's my balance") costs one model call and a template. A narrow one ("is my phone 5G?") costs two. Only a question that genuinely needs several lookups at once ("am I eligible for 5G?" depends on both the plan and the device) enters the LangGraph graph: a plan node picks the tools, a deterministic fetch node calls them concurrently, an answer node writes the reply grounded in what came back.</p>
-            <p>When the router isn't confident, the assistant asks one clarifying question and calls nothing. The routing design avoids calling account tools when intent is unresolved.</p>
-          </div>
-        </div>
-        <div class="reveal">
-          <table class="spec-table" aria-label="Project facts">
-            <tbody>
-              <tr><th scope="row">Role</th><td>Solo &mdash; architecture, backend, frontend, Azure deployment, testing; AI pair-programmed throughout</td></tr>
-              <tr><th scope="row">Runs on</th><td>A 1&nbsp;GB Ubuntu Azure VM behind nginx; no local models by design</td></tr>
-              <tr><th scope="row">Models</th><td>Azure OpenAI GPT-5-series for routing, planning and answers; a Realtime voice model; a live-transcription model; a TTS model for read-aloud</td></tr>
-              <tr><th scope="row">Orchestration</th><td>Initially LangGraph plan / fetch / answer; subsequently migrated to a Microsoft Agent Framework supervisor-specialist workflow shared by chat and voice relays</td></tr>
-              <tr><th scope="row">State &amp; search</th><td>Azure Cosmos DB for NoSQL (one document per conversation); Azure AI Search over history</td></tr>
-              <tr><th scope="row">Voice transport</th><td>WebRTC from the browser straight to Azure; a self-hosted TURN relay for networks that block UDP</td></tr>
-              <tr><th scope="row">Verification</th><td>184 tests locally/on the VM and seven live functional cases, as recorded in the latest resume. POC validation, not production traffic evidence.</td></tr>
-              <tr><th scope="row">Languages (voice)</th><td>English, Hindi, Telugu, Tamil &mdash; detected and switched mid-call</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <p class="eyebrow">Architecture</p>
-          <h2>Original architecture: two front ends, one gate, five tools.</h2>
-        </div>
-        <figure class="figure diagram reveal">
-          <div class="figure-scroll" tabindex="0" role="region" aria-label="Historical architecture diagram; scroll horizontally for the full diagram">
-          <svg viewBox="0 0 1000 500" role="img" aria-labelledby="arch-title arch-desc" xmlns="http://www.w3.org/2000/svg">
-            <title id="arch-title">System architecture</title>
-            <desc id="arch-desc">Browser chat and voice both reach a FastAPI gateway. Chat goes through an intent router that either calls a tool directly, asks a clarifying question, or runs a LangGraph plan, fetch, answer graph. Voice connects the browser directly to Azure's Realtime API over WebRTC and calls back to the gateway for tools. All tool calls pass through one allow-listed tool layer to the telecom APIs. Cosmos DB stores conversations and Azure AI Search indexes them.</desc>
-            <style>
-              .box { fill: var(--paper); stroke: var(--rule-strong); stroke-width: 1.2; }
-              .box.hot { fill: var(--signal-soft); stroke: var(--signal); }
-              .box.side { stroke-dasharray: 4 3; }
-              .lbl { font: 600 12.5px var(--font-mono); fill: var(--ink); }
-              .sub { font: 400 10.5px var(--font-mono); fill: var(--ink-3); }
-              .lane { font: 500 10px var(--font-mono); fill: var(--signal); letter-spacing: 0.14em; }
-              .ln { stroke: var(--rule-strong); stroke-width: 1.2; fill: none; }
-              .ln.hot { stroke: var(--signal); }
-              .ln.dash { stroke-dasharray: 5 4; }
-              .ln:not(.dash) { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 900ms ease; }
-              .figure.is-drawn .ln:not(.dash) { stroke-dashoffset: 0; }
-              @media (prefers-reduced-motion: reduce) {
-                .ln:not(.dash) { stroke-dashoffset: 0; transition: none; }
-              }
-            </style>
-            <defs>
-              <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-                <path d="M0 0 L10 5 L0 10 z" fill="var(--rule-strong)"/>
-              </marker>
-              <marker id="ahh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-                <path d="M0 0 L10 5 L0 10 z" fill="var(--signal)"/>
-              </marker>
-            </defs>
-
-            <text class="lane" x="24" y="30">VOICE PATH</text>
-            <text class="lane" x="24" y="150">CHAT PATH</text>
-
-            <!-- voice lane: browser talks to Azure directly -->
-            <rect class="box hot" x="300" y="42" width="230" height="64" rx="3"/>
-            <text class="lbl" x="316" y="68">Azure OpenAI Realtime</text>
-            <text class="sub" x="316" y="88">speech in/out, decides tool calls</text>
-            <path class="ln hot" pathLength="1" d="M109 162 V74 H298" marker-end="url(#ahh)" marker-start="url(#ahh)"/>
-            <text class="sub" x="130" y="128">audio: browser &harr; Azure directly, never via the backend</text>
-
-            <!-- the browser -->
-            <rect class="box" x="24" y="164" width="170" height="64" rx="3"/>
-            <text class="lbl" x="40" y="190">Browser</text>
-            <text class="sub" x="40" y="210">chat + voice, WebRTC</text>
-
-            <!-- gateway -->
-            <rect class="box" x="24" y="300" width="170" height="64" rx="3"/>
-            <text class="lbl" x="40" y="326">FastAPI gateway</text>
-            <text class="sub" x="40" y="346">owns identity</text>
-            <path class="ln" pathLength="1" d="M109 228 V298" marker-end="url(#ah)"/>
-            <text class="sub" x="120" y="268">chat turns &middot; voice token &middot; voice tool calls</text>
-
-            <!-- router -->
-            <rect class="box hot" x="300" y="300" width="230" height="64" rx="3"/>
-            <text class="lbl" x="316" y="326">Intent router (LLM)</text>
-            <text class="sub" x="316" y="346">intent &middot; confidence &middot; scope</text>
-            <path class="ln hot" pathLength="1" d="M194 332 H298" marker-end="url(#ahh)"/>
-
-            <!-- three outcomes -->
-            <rect class="box" x="620" y="164" width="220" height="52" rx="3"/>
-            <text class="lbl" x="636" y="186">Direct tool call</text>
-            <text class="sub" x="636" y="204">high confidence &rarr; template</text>
-
-            <rect class="box" x="620" y="232" width="220" height="52" rx="3"/>
-            <text class="lbl" x="636" y="254">Ask one question</text>
-            <text class="sub" x="636" y="272">low confidence &rarr; no API hit</text>
-
-            <rect class="box hot" x="620" y="300" width="220" height="64" rx="3"/>
-            <text class="lbl" x="636" y="324">LangGraph graph</text>
-            <text class="sub" x="636" y="344">plan &rarr; parallel fetch &rarr; answer</text>
-
-            <path class="ln" pathLength="1" d="M530 332 H575 V190 H618" marker-end="url(#ah)"/>
-            <path class="ln" pathLength="1" d="M575 258 H618" marker-end="url(#ah)"/>
-            <path class="ln hot" pathLength="1" d="M530 332 H618" marker-end="url(#ahh)"/>
-
-            <!-- tool layer -->
-            <rect class="box" x="620" y="400" width="220" height="56" rx="3"/>
-            <text class="lbl" x="636" y="422">Allow-listed tool layer</text>
-            <text class="sub" x="636" y="442">5 read-only tools, nothing else</text>
-            <path class="ln" pathLength="1" d="M730 364 V398" marker-end="url(#ah)"/>
-            <path class="ln" pathLength="1" d="M860 216 V232 M860 284 V300"/>
-            <path class="ln" pathLength="1" d="M860 190 H852 V428 H842" marker-end="url(#ah)"/>
-
-            <rect class="box" x="880" y="400" width="100" height="56" rx="3"/>
-            <text class="lbl" x="896" y="422">Telecom</text>
-            <text class="lbl" x="896" y="440">APIs</text>
-            <path class="ln" pathLength="1" d="M840 414 H878" marker-end="url(#ah)"/>
-
-            <!-- side services and the voice tool-call route, kept below the boxes -->
-            <path class="ln dash" d="M109 364 V428 H298" marker-end="url(#ah)"/>
-            <path class="ln dash" d="M109 428 V482 H730 V458" marker-end="url(#ah)"/>
-            <text class="sub" x="120" y="476">voice tool calls &rarr; the same tool layer</text>
-
-            <rect class="box side" x="300" y="400" width="150" height="56" rx="3"/>
-            <text class="lbl" x="316" y="422">Cosmos DB</text>
-            <text class="sub" x="316" y="442">conversation history</text>
-            <rect class="box side" x="464" y="400" width="146" height="56" rx="3"/>
-            <text class="lbl" x="480" y="422">Azure AI Search</text>
-            <text class="sub" x="480" y="442">search over history</text>
-          </svg>
-          </div>
-          <figcaption>Historical LangGraph architecture, preceding the MAF migration. Redrawn without client names, endpoints or host identifiers.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <p class="eyebrow">Five model call sites</p>
-          <h2>Where an LLM actually decides something.</h2>
-          <p class="lede">"Agent" here means a point where a model is given a prompt and asked to decide or generate. Everything not in this table is deterministic code.</p>
-        </div>
-        <div class="table-wrap reveal">
-          <table class="spec-table">
-            <thead>
-              <tr><th>Call site</th><th>Fires when</th><th>Decides or produces</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Router</td><td data-label="Fires when">Every chat turn</td><td data-label="Produces">Intent, confidence, scope (broad or specific), candidate intents, and a clarifying question if uncertain &mdash; all in one call.</td></tr>
-              <tr><td>Plan node</td><td data-label="Fires when">Only when the router says the question is complex</td><td data-label="Produces">Which of the five tools are relevant.</td></tr>
-              <tr><td>Answer node</td><td data-label="Fires when">After the plan's tools have been fetched, concurrently</td><td data-label="Produces">The final answer, grounded in the real data from every tool that succeeded.</td></tr>
-              <tr><td>Narrow synthesizer</td><td data-label="Fires when">Scope is specific ("sms", "is my phone 5G")</td><td data-label="Produces">A short answer extracting just the one fact asked about from one tool's already-fetched data.</td></tr>
-              <tr><td>Realtime voice model</td><td data-label="Fires when">For the whole duration of a call</td><td data-label="Produces">The spoken conversation: understanding audio, choosing when to call a tool, speaking, matching the caller's language.</td></tr>
-              <tr><td><em>Transcription</em></td><td data-label="Fires when">Every voice utterance</td><td data-label="Produces">Captions only &mdash; no reasoning. Its output drives the client-side language detection below.</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <p class="eyebrow">Approaches explored</p>
-          <h2>Implementation history and migration.</h2>
-          <p class="lede">Early experiments compared hosted agents and explicit routing. The independently deployed POC first used LangGraph, then migrated to a self-hosted MAF supervisor-specialist workflow. The diagram and walkthrough above document the original design.</p>
-        </div>
-        <div class="steps reveal">
-          <div class="step">
-            <div class="step-n">01</div>
-            <div>
-              <h3>Azure AI Foundry prompt agent with OpenAPI tools</h3>
-              <p>The telecom APIs exposed to a Foundry agent as OpenAPI tools, with the UI rendering the JSON the agent returned according to prompt instructions. Fastest to stand up. For this POC it gave the least control over routing decisions, and every answer's shape lived in a prompt.</p>
-            </div>
-          </div>
-          <div class="step">
-            <div class="step-n">02</div>
-            <div>
-              <h3>Foundry hosted agents, built in code with the Microsoft Agent Framework</h3>
-              <p>The same agent defined in code with MAF and hosted inside Foundry. Cleaner than prompt-only, and the hosting handled a lot. In this case the per-turn latency and the platform's own handling of state sat awkwardly with a voice-first experience.</p>
-            </div>
-          </div>
-          <div class="step">
-            <div class="step-n">03</div>
-            <div>
-              <h3>Microsoft Agent Framework, self-hosted</h3>
-              <p>The later implementation migrated to a Microsoft Agent Framework supervisor-specialist workflow shared by chat and voice relays. Approved account tools, bounded execution, Cosmos DB context and timing traces remained explicit application responsibilities.</p>
-            </div>
-          </div>
-          <div class="step">
-            <div class="step-n">04</div>
-            <div>
-              <h3>FastAPI + a confidence-gated router, LangGraph only for the hard cases</h3>
-              <p>The original implementation used Python routing and a LangGraph plan / fetch / answer graph for multi-lookup questions, alongside WebRTC voice. This is preserved as historical architecture rather than presented as the current enterprise platform.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <p class="eyebrow">What was actually hard</p>
-          <h2>The parts that took several rounds to get right.</h2>
-        </div>
-        <div class="panel-grid">
-          <article class="card reveal">
-            <h3>Language switching mid-call</h3>
-            <p>Left to itself, the voice model kept whatever language the previous turn was in &mdash; a caller who switched from Hindi to Telugu got Hindi back, once with an explanation of why. Telling it the language after the fact was worse, because the transcript arrives after it has often already started answering. The fix changed who controls turn-taking: server-side voice detection still commits the utterance but no longer auto-replies; the browser waits for the transcript, detects the script by Unicode block (filler words deliberately below the threshold so "haan" can't flip the session), sends the model an explicit current-language instruction, and only then asks for a response. This trades additional turn coordination for explicit language control.</p>
-          </article>
-          <article class="card reveal">
-            <h3>An Azure API that replaces instead of merges</h3>
-            <p>Enabling transcription at session-creation time returned a deployment-not-found error &mdash; a platform quirk, not a config mistake &mdash; so transcription had to be switched on after connecting, over the data channel. Then the voice kept silently resetting. Cause: the update event replaces nested objects wholesale rather than merging them, so a partial update that only mentioned transcription wiped the voice setting. Both payloads now come from one shared config function, so nothing can drift between them.</p>
-          </article>
-          <article class="card reveal">
-            <h3>Voice through a corporate network</h3>
-            <p>WebRTC connectivity differed across personal and managed devices. A TURN relay with short-lived credentials was implemented, but the evidence does not establish that voice worked on every corporate network. Deployment and universal network compatibility are different claims.</p>
-          </article>
-          <article class="card reveal">
-            <h3>Small box, honest failure modes</h3>
-            <p>The POC ran on an Azure Ubuntu VM with remote models. Bounded execution and defined responses handle model timeouts, malformed output and tool failures. Account identity stays in application-controlled context rather than being chosen by a model.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap two-col">
-        <div class="reveal">
-          <p class="eyebrow">Also in the build</p>
-          <h2 class="h2-sm">Product surface, not just plumbing.</h2>
-          <div class="prose mt-sm">
-            <ul>
-              <li>Persistent, resumable conversations &mdash; a refresh restores the open thread; a recents list and full-text search across history.</li>
-              <li>Rich data cards for balance, plan, device, purchases and offers, with screen-reader text kept alongside them.</li>
-              <li>A personalised first turn that still answers the actual question, with live account figures appended.</li>
-              <li>Thumbs up/down feedback persisted per message; read-aloud on every reply with a browser-speech fallback.</li>
-              <li>A live mic waveform, an in-page debug drawer that logs every raw realtime event (which is how the Azure quirks above were found without a debugger), light/dark theme, no framework, no build step.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="reveal">
-          <p class="eyebrow">Stack</p>
-          <div class="tag-row mt-xs">
-            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Azure OpenAI</span><span class="tag">Realtime API</span><span class="tag">LangGraph</span><span class="tag">Azure AI Foundry (explored)</span><span class="tag">Microsoft Agent Framework (implemented migration)</span><span class="tag">Azure Cosmos DB</span><span class="tag">Azure AI Search</span><span class="tag">Azure VM</span><span class="tag">WebRTC</span><span class="tag">coturn (TURN)</span><span class="tag">nginx</span><span class="tag">systemd</span><span class="tag">Let's Encrypt</span><span class="tag">pytest</span><span class="tag">Vanilla JS</span>
-          </div>
-          <div class="note mt-md">This was client work. What's shown here is the engineering; the client, its API contracts, hostnames and internal tracking references are intentionally left out. Happy to go deeper in conversation.</div>
-          <div class="hero-actions mt-md">
-            <a class="btn btn-primary" href="/#contact">Talk about this work</a>
-            <a class="btn btn-secondary" href="projects.html">All work</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <span>VSSV Aditya Ram &middot; vaditya.in</span>
-    <span><a href="/#work">Work</a> &nbsp;&middot;&nbsp; <a href="/#contact">Contact</a></span>
-  </footer>
-
-  <script src="script.js"></script>
-  <script src="project-preview.js" defer></script>
-  <script src="ask-widget.js" defer></script>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header" data-header="">
+<a aria-label="VSSV Aditya Ram home" class="brand" href="/">
+<span aria-hidden="true" class="brand-mark">
+<svg focusable="false" viewbox="22 12 46 40"><polygon points="40,14 50,14 34,50 24,50"></polygon><polygon points="40,14 50,14 66,50 56,50"></polygon><polygon class="signal" points="39.3,38 50.7,38 53.8,45 36.2,45"></polygon></svg>
+</span>
+<span class="brand-name"><b>VSSV</b> Aditya Ram</span>
+</a>
+<nav aria-label="Main navigation" class="site-nav" data-nav="" id="site-nav">
+<a href="/#work">Work</a>
+<a href="/#about">About</a>
+<a href="/#skills">Skills</a>
+<a href="/#experience">Experience</a>
+<a href="/#contact">Contact</a>
+<a class="nav-resume" download="" href="assets/VSSV_Aditya_Ram_Resume.pdf">Resume</a>
+</nav>
+<button aria-label="Switch to dark mode" aria-pressed="true" class="theme-toggle" data-theme-toggle="" title="Switch to dark mode" type="button">
+<svg aria-hidden="true" class="theme-icon theme-icon-sun" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+<svg aria-hidden="true" class="theme-icon theme-icon-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+</button>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-nav-toggle="" type="button">
+<span></span><span></span><span></span>
+</button>
+</header>
+<main id="main-content" tabindex="-1"><section class="page-hero"><div class="wrap"><nav aria-label="Breadcrumb" class="breadcrumbs"><ol><li><a href="/">Home</a></li><li><a href="projects.html">Work</a></li><li aria-current="page">Earlier conversational AI POC</li></ol></nav><p class="eyebrow">Professional engineering · TCS</p><h1>Earlier conversational AI POC</h1><p class="lede">A historical professional proof of concept focused on application development and conversational interfaces.</p></div></section><section class="sec" id="contribution"><div class="wrap"><div class="sec-head"><h2>Experience gained</h2></div><div class="case-prose"><p>I developed an earlier conversational AI proof of concept at TCS. The work provided experience in application development, conversational behaviour, evaluation and demonstration.</p><p>This earlier work is separate from subsequent enterprise application contributions. Its value in my portfolio is the engineering experience gained in turning requirements into working software and learning through validation and feedback.</p></div></div></section><section class="sec" id="learning"><div class="wrap"><div class="sec-head"><h2>General engineering practice</h2></div><div class="case-prose"><p>Prototypes help explore usability, test assumptions and communicate ideas. I use them to examine application behaviour and refine the design with feedback.</p><p>Project-specific designs and implementation details are not included here. <a href="engineering-playground.html">Explore independent fictional exercises in the engineering playground</a>.</p></div></div></section></main> <footer class="site-footer">
+<span>VSSV Aditya Ram · vaditya.in</span>
+<span><a href="/#work">Work</a>  ·  <a href="/#contact">Contact</a></span>
+</footer>
+<script src="script.js"></script>
+<script defer="" src="ask-widget.js"></script>
 </body>
 </html>

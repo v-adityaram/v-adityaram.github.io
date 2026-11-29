@@ -4,61 +4,189 @@
 
   // Editorial relationships: shared engineering capabilities, not a live dependency graph.
   const projects = [
-    {
-      id: 'incident', title: 'Incident response AI', status: 'TCS · Client proof of concept',
-      client: 'Beauty industry client',
-      description: 'Turns monitoring evidence into a timeline, ranked root-cause hypotheses and a recovery plan. Citations are checked in code; recovery stays behind human approval.',
-      metrics: [['Evidence-grounded', 'diagnosis hypotheses'], ['Human approval', 'before recovery actions']],
-      stack: ['Azure AI Foundry', 'Python', 'GPT-5', 'Azure VM'],
-      capabilities: ['agents', 'retrieval', 'approval', 'deployment'],
-      href: 'project-enterprise-work.html#incident', link: 'Explore the engineering',
-    },
-    {
-      id: 'telecom', title: 'Enterprise conversational AI', status: 'TCS · Controlled production WhatsApp rollout',
-      client: 'Telecommunications client',
-      description: "Production WhatsApp engineering with durable FastAPI/Cosmos processing, shared MAF workflows, scoped account tools, Azure AI Search RAG and handover to the existing customer-support platform. Application-side Nemotron integration and correlated telemetry support operational diagnosis. Separately owned browser Realtime IVR development; production status does not extend to every channel.",
-      metrics: [['Native WhatsApp', 'controlled production rollout'], ['Browser IVR', 'separate voice development']],
-      stack: ['Python / FastAPI', 'MAF', 'Azure AI Search', 'NVIDIA Nemotron', 'Existing customer-support platform'],
-      capabilities: ['agents', 'retrieval', 'voice', 'approval', 'deployment', 'handover', 'reliability', 'observability'],
-      href: 'project-enterprise-ai.html', link: 'Explore the enterprise case study',
-    },
-    {
-      id: 'sales', title: 'Sales & service assistants', status: 'TCS · Client prototypes',
-      client: 'Roofing manufacturer client',
-      description: 'Two assistants for orders, products and warranties. Python owns pricing, stock and credit checks. People confirm orders, and uncertain warranty answers go to a review queue.',
-      metrics: [['Deterministic checks', 'pricing, stock and credit'], ['Client demo', 'prototype delivery']],
-      stack: ['Azure AI Foundry', 'FastAPI', 'Python', 'WebRTC'],
-      capabilities: ['agents', 'voice', 'approval', 'deployment'],
-      href: 'project-enterprise-work.html#sales', link: 'Explore the engineering',
-    },
-    {
-      id: 'portfolio', title: 'Ask about Aditya', status: 'Independent · Live product',
-      client: 'The assistant on this website',
-      description: 'Answers questions from my published work, with source links and a model fallback. A small corpus taught a useful lesson: retrieve less aggressively when dropping context costs more than including it.',
-      metrics: [['Source-linked', 'answers about my work'], ['2 providers', 'generation + fallback']],
-      stack: ['Cloudflare Workers', 'Vectorize', 'Gemini', 'Workers AI'],
-      capabilities: ['retrieval', 'deployment', 'reliability'],
-      href: 'projects.html#ask-aditya', link: 'See how it works',
-    },
-    {
-      id: 'budget', title: 'Budget, with an assistant.', status: 'Independent · Live product',
-      client: 'A finance app I build, operate and use',
-      description: 'Daily budgeting with a text-and-voice assistant. Shorthand expenses need no model call. AI-proposed changes wait for confirmation, with a second model provider available as a fallback.',
-      metrics: [['Confirm first', 'before AI-proposed changes'], ['Used daily', 'a personal, live product']],
-      stack: ['Cloudflare Workers', 'D1', 'Gemini', 'TypeScript'],
-      capabilities: ['agents', 'approval', 'deployment'],
-      href: 'live-project-budget.html', link: 'Explore Budget',
-    },
-    {
-      id: 'paperbrief', title: 'PaperBrief AI', status: 'Independent · Research project',
-      client: 'A workspace for scientific literature',
-      description: 'Explore and compare research papers with retrieval, local-model chat and relationship graphs. PDF parsing and PubMed retrieval bring the source material into one workspace.',
-      metrics: [['Local LLM', 'Ollama / Phi-3 chat'], ['Paper graphs', 'relationship analysis']],
-      stack: ['Python', 'Streamlit', 'Ollama', 'NetworkX'],
-      capabilities: ['retrieval'],
-      href: 'projects.html#paperbrief', link: 'View the project',
-    },
-  ];
+  {
+    "id": "incident",
+    "title": "AI-assisted operations",
+    "status": "TCS · Professional proof of concept",
+    "client": "Professional work at TCS",
+    "description": "AI-assisted operations prototyping, interface development and evaluation.",
+    "metrics": [
+      [
+        "Evidence review",
+        "Engineering experience"
+      ],
+      [
+        "Human judgment",
+        "Engineering experience"
+      ]
+    ],
+    "stack": [
+      "Application engineering",
+      "Evaluation",
+      "Collaboration"
+    ],
+    "capabilities": [
+      "agents",
+      "retrieval",
+      "approval",
+      "deployment"
+    ],
+    "href": "project-enterprise-work.html#incident",
+    "link": "Explore the engineering"
+  },
+  {
+    "id": "telecom",
+    "title": "Enterprise Applied AI",
+    "status": "TCS · Professional engineering",
+    "client": "Professional work at TCS",
+    "description": "Application integration, knowledge retrieval and conversational AI development, with collaboration and production delivery support.",
+    "metrics": [
+      [
+        "Application engineering",
+        "Engineering experience"
+      ],
+      [
+        "Delivery support",
+        "Engineering experience"
+      ]
+    ],
+    "stack": [
+      "Application engineering",
+      "Evaluation",
+      "Collaboration"
+    ],
+    "capabilities": [
+      "agents",
+      "retrieval",
+      "voice",
+      "approval",
+      "deployment",
+      "handover",
+      "reliability",
+      "observability"
+    ],
+    "href": "project-enterprise-ai.html",
+    "link": "Explore the enterprise case study"
+  },
+  {
+    "id": "sales",
+    "title": "Customer service applications",
+    "status": "TCS · Professional prototypes",
+    "client": "Professional work at TCS",
+    "description": "Customer-service and sales-assistance prototyping, validation and stakeholder demonstrations.",
+    "metrics": [
+      [
+        "Application development",
+        "Engineering experience"
+      ],
+      [
+        "Feedback",
+        "Engineering experience"
+      ]
+    ],
+    "stack": [
+      "Application engineering",
+      "Evaluation",
+      "Collaboration"
+    ],
+    "capabilities": [
+      "agents",
+      "voice",
+      "approval",
+      "deployment"
+    ],
+    "href": "project-enterprise-work.html#sales",
+    "link": "Explore the engineering"
+  },
+  {
+    "id": "portfolio",
+    "title": "Ask about Aditya",
+    "status": "Independent Â· Live product",
+    "client": "The assistant on this website",
+    "description": "Answers questions from my published work, with source links and a model fallback. A small corpus taught a useful lesson: retrieve less aggressively when dropping context costs more than including it.",
+    "metrics": [
+      [
+        "Source-linked",
+        "answers about my work"
+      ],
+      [
+        "2 providers",
+        "generation + fallback"
+      ]
+    ],
+    "stack": [
+      "Cloudflare Workers",
+      "Vectorize",
+      "Gemini",
+      "Workers AI"
+    ],
+    "capabilities": [
+      "retrieval",
+      "deployment",
+      "reliability"
+    ],
+    "href": "projects.html#ask-aditya",
+    "link": "See how it works"
+  },
+  {
+    "id": "budget",
+    "title": "Budget, with an assistant.",
+    "status": "Independent Â· Live product",
+    "client": "A finance app I build, operate and use",
+    "description": "Daily budgeting with a text-and-voice assistant. Shorthand expenses need no model call. AI-proposed changes wait for confirmation, with a second model provider available as a fallback.",
+    "metrics": [
+      [
+        "Confirm first",
+        "before AI-proposed changes"
+      ],
+      [
+        "Used daily",
+        "a personal, live product"
+      ]
+    ],
+    "stack": [
+      "Cloudflare Workers",
+      "D1",
+      "Gemini",
+      "TypeScript"
+    ],
+    "capabilities": [
+      "agents",
+      "approval",
+      "deployment"
+    ],
+    "href": "live-project-budget.html",
+    "link": "Explore Budget"
+  },
+  {
+    "id": "paperbrief",
+    "title": "PaperBrief AI",
+    "status": "Independent Â· Research project",
+    "client": "A workspace for scientific literature",
+    "description": "Explore and compare research papers with retrieval, local-model chat and relationship graphs. PDF parsing and PubMed retrieval bring the source material into one workspace.",
+    "metrics": [
+      [
+        "Local LLM",
+        "Ollama / Phi-3 chat"
+      ],
+      [
+        "Paper graphs",
+        "relationship analysis"
+      ]
+    ],
+    "stack": [
+      "Python",
+      "Streamlit",
+      "Ollama",
+      "NetworkX"
+    ],
+    "capabilities": [
+      "retrieval"
+    ],
+    "href": "projects.html#paperbrief",
+    "link": "View the project"
+  }
+];
 
   const filters = Array.from(atlas.querySelectorAll('[data-atlas-filter]'));
   const nodes = Array.from(atlas.querySelectorAll('[data-atlas-node]'));
