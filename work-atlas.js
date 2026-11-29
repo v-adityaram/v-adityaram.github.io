@@ -40,7 +40,7 @@
     "title": "Enterprise AI systems",
     "status": "TCS · Enterprise development and production support",
     "client": "Professional work at TCS",
-    "description": "Owned integration and cross-channel retrieval, co-developed agent workflows and independently engineered browser voice applications. Supported UAT and production delivery.",
+    "description": "Owned integration and cross-channel retrieval, co-developed agent workflows and independently engineered browser voice. Integrated contextual customer-care handover and supported UAT and production delivery.",
     "metrics": [
       [
         "Integration and retrieval",
@@ -55,7 +55,7 @@
       "Agentic AI",
       "Enterprise integration",
       "RAG",
-      "Voice AI"
+      "Voice and human handover"
     ],
     "capabilities": [
       "agents",
