@@ -6,24 +6,25 @@
   const projects = [
   {
     "id": "incident",
-    "title": "AI-assisted operations",
-    "status": "TCS · Professional proof of concept",
+    "title": "Intelligent incident response",
+    "status": "TCS · Enterprise proof of concept",
     "client": "Professional work at TCS",
-    "description": "AI-assisted operations prototyping, interface development and evaluation.",
+    "description": "Developed AI-assisted operational diagnosis with deterministic evidence processing, grounded recommendations and human approval boundaries.",
     "metrics": [
       [
-        "Evidence review",
-        "Engineering experience"
+        "Evidence processing",
+        "Grounded recommendations"
       ],
       [
-        "Human judgment",
-        "Engineering experience"
+        "Human review",
+        "Approval boundaries"
       ]
     ],
     "stack": [
-      "Application engineering",
+      "Generative AI",
+      "Data processing",
       "Evaluation",
-      "Collaboration"
+      "Human-in-the-loop"
     ],
     "capabilities": [
       "agents",
@@ -36,24 +37,25 @@
   },
   {
     "id": "telecom",
-    "title": "Enterprise Applied AI",
-    "status": "TCS · Professional engineering",
+    "title": "Enterprise AI systems",
+    "status": "TCS · Enterprise development and production support",
     "client": "Professional work at TCS",
-    "description": "Application integration, knowledge retrieval and conversational AI development, with collaboration and production delivery support.",
+    "description": "Owned integration and cross-channel retrieval, co-developed agent workflows and independently engineered browser voice applications. Supported UAT and production delivery.",
     "metrics": [
       [
-        "Application engineering",
-        "Engineering experience"
+        "Integration and retrieval",
+        "Individual ownership"
       ],
       [
-        "Delivery support",
-        "Engineering experience"
+        "Multi-agent workflows",
+        "Co-developed"
       ]
     ],
     "stack": [
-      "Application engineering",
-      "Evaluation",
-      "Collaboration"
+      "Agentic AI",
+      "Enterprise integration",
+      "RAG",
+      "Voice AI"
     ],
     "capabilities": [
       "agents",
@@ -70,24 +72,25 @@
   },
   {
     "id": "sales",
-    "title": "Customer service applications",
-    "status": "TCS · Professional prototypes",
+    "title": "AI-powered sales and service",
+    "status": "TCS · Enterprise proof of concept",
     "client": "Professional work at TCS",
-    "description": "Customer-service and sales-assistance prototyping, validation and stakeholder demonstrations.",
+    "description": "Developed business-service integrations and structured response handling, optimized application behavior and supported stakeholder demonstrations.",
     "metrics": [
       [
-        "Application development",
-        "Engineering experience"
+        "Business workflows",
+        "API integration"
       ],
       [
-        "Feedback",
-        "Engineering experience"
+        "Response validation",
+        "Functional testing"
       ]
     ],
     "stack": [
-      "Application engineering",
-      "Evaluation",
-      "Collaboration"
+      "Agentic AI",
+      "API integration",
+      "Performance optimization",
+      "Testing"
     ],
     "capabilities": [
       "agents",
