@@ -78,6 +78,21 @@
       opened = true;
       addMessage("bot", "Hi! Ask me anything about Aditya's projects, skills, or experience — I'll answer from what's actually on this site and his resume.");
     }
+    if (!panel.querySelector('.suggestions')) {
+      const list = document.createElement('div');
+      list.className = 'suggestions';
+      const prompts = location.pathname.includes('enterprise') ?
+        ['What did Aditya own on WhatsApp?', 'How was containment measured?', 'What did he build for voice?'] :
+        ['What has Aditya shipped?', 'How does he use RAG?', 'Which certifications does he hold?'];
+      for (const question of prompts) {
+        const choice = document.createElement('button');
+        choice.type = 'button';
+        choice.textContent = question;
+        choice.onclick = () => { inputEl.value = question; inputEl.focus(); };
+        list.append(choice);
+      }
+      messagesEl.append(list);
+    }
     inputEl.focus({ preventScroll: true });
   }
 
@@ -103,6 +118,7 @@
     const question = inputEl.value.trim();
     if (!question) return;
     inputEl.value = "";
+    panel.querySelector(".suggestions").hidden = true;
     addMessage("user", question);
 
     busy = true;

@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vaditya.in/</loc></url>
-  <url><loc>https://vaditya.in/projects.html</loc></url>
-  <url><loc>https://vaditya.in/project-telecom-assistant.html</loc></url>
-  <url><loc>https://vaditya.in/live-project-budget.html</loc></url>
-  <url><loc>https://vaditya.in/work-atlas.html</loc></url>
-<url><loc>https://vaditya.in/project-enterprise-ai.html</loc></url><url><loc>https://vaditya.in/project-enterprise-work.html</loc></url><url><loc>https://vaditya.in/engineering-playground.html</loc></url></urlset>
+  <url><loc>https://vaditya.in/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://vaditya.in/project-enterprise-work.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://vaditya.in/project-enterprise-ai.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://vaditya.in/project-telecom-assistant.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://vaditya.in/work-atlas.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://vaditya.in/engineering-playground.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://vaditya.in/projects.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://vaditya.in/live-project-budget.html</loc><lastmod>2026-12-12</lastmod></url>
+</urlset>
